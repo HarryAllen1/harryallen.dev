@@ -23,7 +23,7 @@
 		"@sveltejs/vite-plugin-svelte": "7.3.0",
 		"@tailwindcss/vite": "4.3.3",
 		"@types/eslint": "9.6.1",
-		"@types/eslint-config-prettier": "6.11.3",
+		"@types/eslint-config-prettier": "10.1.8",
 		"@types/node": "26.6.2",
 		"clsx": "2.1.1",
 		"eslint": "10.11.0",
